@@ -50,6 +50,8 @@ STYLE_PATH="./gaussian-dataset/styles/style_0.jpg" \
 bash train_style.sh
 ```
 
+`Stylized PLY` and `Rendered images` will be placed in the `gaussian-output` folder
+
 ## Your Own Scenes
 
 ### 1. Prepare Dataset
