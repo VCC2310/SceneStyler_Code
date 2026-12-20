@@ -35,6 +35,10 @@ Then place the `gaussian-dataset` and `gaussian-output` folders in the same dire
 ### 2. Run train_style.sh
 
 ```shell
+cd [the directory containing train_style.sh]
+```
+
+```shell
 SRC_PATH="[path to dataset]" \
 PLY_PATH="[path to pre-trained ply]" \
 STYLE_PATH="[path to style image]" \
