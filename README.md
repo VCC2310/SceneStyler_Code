@@ -32,24 +32,22 @@ Please download from Google Drive | [Dataset](https://drive.google.com/file/d/1C
 
 And place the extracted `gaussian-dataset` and `gaussian-output` folders in the same directory as `gs_style.sh`
 
-### 2. Run gs_style.sh
+### 2. Run train_style.sh
 
 ```shell
-python benchmark.py --mcmc \
-    -m360 [path to mipnerf360 dataset] \
-    -ns [path to nerfsynthetic dataset] \
-    -tnt [path to tanks and temples dataset] \
-    -db [path to deepblending dataset]
+SRC_PATH="[path to dataset]" \
+PLY_PATH="[path to pre-trained ply]" \
+STYLE_PATH="[path to style image]" \
+bash train_style.sh
 ```
 
 e.g.
 
 ```shell
-python benchmark.py --mcmc \
-    -m360 [path to mipnerf360 dataset] \
-    -ns [path to nerfsynthetic dataset] \
-    -tnt [path to tanks and temples dataset] \
-    -db [path to deepblending dataset]
+SRC_PATH="./gaussian-dataset/llff/fern/" \
+PLY_PATH="./gaussian-output/llff/fern/point_cloud/iteration_30000/point_cloud.ply" \
+STYLE_PATH="./gaussian-dataset/styles/style_0.jpg" \
+bash train_style.sh
 ```
 
 ## Training Your Own Scenes
