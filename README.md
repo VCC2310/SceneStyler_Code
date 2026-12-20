@@ -25,6 +25,7 @@ pip install -r requirements.txt
 ## Quick Start
 
 ### 1. Download Dataset and Model
+
 We prepare the Dataset we used in paper and the Pre-Trained Model
 
 Please download from Google Drive | [Dataset](https://drive.google.com/file/d/1CRr0W5dr2uyzueSdJYOrXKbBoboS3cd-/view?usp=drive_link) | [Pre-Trained Model](https://drive.google.com/file/d/11GUFzzwlS8ZuKHKw8kG6SkOt-MvkdFSG/view?usp=drive_link) |
@@ -32,6 +33,7 @@ Please download from Google Drive | [Dataset](https://drive.google.com/file/d/1C
 And place the extracted `gaussian-dataset` and `gaussian-output` folders in the same directory as `gs_style.sh`
 
 ### 2. Run gs_style.sh
+
 ```shell
 python benchmark.py --mcmc \
     -m360 [path to mipnerf360 dataset] \
@@ -39,7 +41,9 @@ python benchmark.py --mcmc \
     -tnt [path to tanks and temples dataset] \
     -db [path to deepblending dataset]
 ```
+
 e.g.
+
 ```shell
 python benchmark.py --mcmc \
     -m360 [path to mipnerf360 dataset] \
