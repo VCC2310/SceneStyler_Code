@@ -8,8 +8,8 @@ Zhihao Wen, Yixin Yang, Bojian Wu, Yang Zhou, Dani Lischinski, Daniel Cohen-Or, 
 
 Create virtual environment.
 ```shell
-conda create -n AuGS python=3.9
-conda activate AuGS
+conda create -n SceneStyler python=3.9
+conda activate SceneStyler
 ```
 
 Install pytorch.
