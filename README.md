@@ -1,4 +1,4 @@
-# Augmented Radiance Field: A General Framework for Enhanced Gaussian Splatting
+# Capacity-Controlled Multi-View Stylization of 3D Gaussian Splatting
 Yixin Yang, Bojian Wu, Yang Zhou, Hui Huang 
 <br>
 | [Project Page](https://xiaoxinyyx.github.io/AuGS/) | [Full Paper](https://xiaoxinyyx.github.io/AuGS/static/images/AuGS_ICLR2026.pdf) | 
