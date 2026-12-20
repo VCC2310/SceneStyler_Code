@@ -50,7 +50,7 @@ STYLE_PATH="./gaussian-dataset/styles/style_0.jpg" \
 bash train_style.sh
 ```
 
-## Training Your Own Scenes
+## Your Own Scenes
 
 ### 1. Prepare Dataset
 
