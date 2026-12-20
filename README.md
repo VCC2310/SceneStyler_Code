@@ -39,6 +39,7 @@ cd [the directory containing train_style.sh]
 ```
 
 ```shell
+GPU_ID=[GPU_ID] \
 SRC_PATH="[path to dataset]" \
 PLY_PATH="[path to pre-trained ply]" \
 STYLE_PATH="[path to style image]" \
@@ -48,6 +49,7 @@ bash train_style.sh
 e.g.
 
 ```shell
+GPU_ID=0 \
 SRC_PATH="./gaussian-dataset/llff/fern/" \
 PLY_PATH="./gaussian-output/llff/fern/point_cloud/iteration_30000/point_cloud.ply" \
 STYLE_PATH="./gaussian-dataset/styles/style_0.jpg" \
@@ -71,6 +73,7 @@ cd [the directory containing train_gs.sh]
 ```
 
 ```shell
+GPU_ID=[GPU_ID] \
 SRC_PATH="[path to your dataset]" \
 MODEL_PATH="[path to save ply]" \
 DEPTH_PATH="[path to depth map]" \
@@ -80,6 +83,7 @@ bash train_gs.sh
 ### 3. Run train_style.sh
 
 ```shell
+GPU_ID=[GPU_ID] \
 SRC_PATH="[path to your dataset]" \
 PLY_PATH="[path to trained ply]" \
 STYLE_PATH="[path to style image]" \
