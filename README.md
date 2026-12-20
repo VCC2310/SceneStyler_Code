@@ -79,6 +79,8 @@ STYLE_MODEL_PATH="[path to save style ply]" \
 bash train_style.sh
 ```
 
+`Stylized PLY` and `Rendered images` will be placed in your `STYLE_MODEL_PATH` folder
+
 <section class="section" id="BibTeX">
   <div class="container is-max-desktop content">
     <h2 class="title">BibTeX</h2>
