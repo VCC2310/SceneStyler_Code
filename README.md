@@ -25,10 +25,11 @@ pip install -r requirements.txt
 ## Quick Start
 
 ### 1. Download Dataset and Model
-We prepare the Dataset we used in paper and the Pre-Trained Model,
+We prepare the Dataset we used in paper and the Pre-Trained Model
+
 Please download from Google Drive | [Dataset](https://drive.google.com/file/d/1CRr0W5dr2uyzueSdJYOrXKbBoboS3cd-/view?usp=drive_link) | [Pre-Trained Model](https://drive.google.com/file/d/11GUFzzwlS8ZuKHKw8kG6SkOt-MvkdFSG/view?usp=drive_link) |
 
-Place the extracted `gaussian-dataset` and `gaussian-output` folders in the same directory as `gs_style.sh`
+And place the extracted `gaussian-dataset` and `gaussian-output` folders in the same directory as `gs_style.sh`
 
 To reproduce our results in the paper, run
 ```shell
