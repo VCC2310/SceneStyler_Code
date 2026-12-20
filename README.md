@@ -31,7 +31,7 @@ Please download from Google Drive | [Dataset](https://drive.google.com/file/d/1C
 
 And place the extracted `gaussian-dataset` and `gaussian-output` folders in the same directory as `gs_style.sh`
 
-To reproduce our results in the paper, run
+### 2. Run gs_style.sh
 ```shell
 python benchmark.py --mcmc \
     -m360 [path to mipnerf360 dataset] \
@@ -39,10 +39,14 @@ python benchmark.py --mcmc \
     -tnt [path to tanks and temples dataset] \
     -db [path to deepblending dataset]
 ```
-
-**Parameters:**
-- `--mcmc`: When added, the base scene is trained with 3DGS-MCMC. Without this flag, 3DGS is used for base scene training.
-- `--sh_degree`: Spherical harmonics degree for scene representation.
+e.g.
+```shell
+python benchmark.py --mcmc \
+    -m360 [path to mipnerf360 dataset] \
+    -ns [path to nerfsynthetic dataset] \
+    -tnt [path to tanks and temples dataset] \
+    -db [path to deepblending dataset]
+```
 
 ## Training Your Own Scenes
 
