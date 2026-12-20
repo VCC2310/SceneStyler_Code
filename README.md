@@ -22,16 +22,7 @@ Install dependencies.
 pip install -r requirements.txt
 ```
 
-Install submodules
-```shell
-pip install ./diff-gaussian-2d-rasterization --no-build-isolation
-pip install ./submodules/simple-knn --no-build-isolation
-pip install ./submodules/fused-ssim --no-build-isolation
-pip install ./submodules/gsplat --no-build-isolation
-pip install ./submodules/wpca
-```
-
-## Results reproduction
+## Quick Start
 
 To reproduce our results in the paper, run
 ```shell
