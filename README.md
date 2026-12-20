@@ -39,7 +39,7 @@ cd [the directory containing train_style.sh]
 ```
 
 ```shell
-GPU_ID=[GPU_ID] \
+GPU_ID=[GPU ID] \
 SRC_PATH="[path to dataset]" \
 PLY_PATH="[path to pre-trained ply]" \
 STYLE_PATH="[path to style image]" \
@@ -73,7 +73,7 @@ cd [the directory containing train_gs.sh]
 ```
 
 ```shell
-GPU_ID=[GPU_ID] \
+GPU_ID=[GPU ID] \
 SRC_PATH="[path to your dataset]" \
 MODEL_PATH="[path to save ply]" \
 DEPTH_PATH="[path to depth map]" \
@@ -83,7 +83,7 @@ bash train_gs.sh
 ### 3. Run train_style.sh
 
 ```shell
-GPU_ID=[GPU_ID] \
+GPU_ID=[GPU ID] \
 SRC_PATH="[path to your dataset]" \
 PLY_PATH="[path to trained ply]" \
 STYLE_PATH="[path to style image]" \
