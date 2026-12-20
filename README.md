@@ -24,6 +24,10 @@ pip install -r requirements.txt
 
 ## Quick Start
 
+### 1. Download Dataset
+We paper the Dataset we used in paper and the Pre-Trained 3DGS,
+Please download them from Google Drive | [Dataset](https://drive.google.com/file/d/1CRr0W5dr2uyzueSdJYOrXKbBoboS3cd-/view?usp=drive_link) | [Pre-Trained 3DGS](https://drive.google.com/file/d/11GUFzzwlS8ZuKHKw8kG6SkOt-MvkdFSG/view?usp=drive_link) |
+
 To reproduce our results in the paper, run
 ```shell
 python benchmark.py --mcmc \
