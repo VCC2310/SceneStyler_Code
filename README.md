@@ -54,7 +54,7 @@ STYLE_PATH="./gaussian-dataset/styles/style_0.jpg" \
 bash train_style.sh
 ```
 
-`Stylized PLY` and `Rendered images` will be placed in the `gaussian-output` folder
+`Stylized PLY` and `Rendered images` will be placed in the `style-output` folder
 
 ## Your Own Scenes
 
@@ -67,7 +67,11 @@ And follow the steps in [Depth regularization](https://github.com/graphdeco-inri
 ### 2. Run train_gs.sh
 
 ```shell
-SRC_PATH="[path to dataset]" \
+cd [the directory containing train_gs.sh]
+```
+
+```shell
+SRC_PATH="[path to your dataset]" \
 MODEL_PATH="[path to save ply]" \
 DEPTH_PATH="[path to depth map]" \
 bash train_gs.sh
@@ -76,8 +80,8 @@ bash train_gs.sh
 ### 3. Run train_style.sh
 
 ```shell
-SRC_PATH="[path to dataset]" \
-PLY_PATH="[path to ply]" \
+SRC_PATH="[path to your dataset]" \
+PLY_PATH="[path to trained ply]" \
 STYLE_PATH="[path to style image]" \
 STYLE_MODEL_PATH="[path to save style ply]" \
 bash train_style.sh
