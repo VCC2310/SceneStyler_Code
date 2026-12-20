@@ -30,7 +30,7 @@ We prepare the Dataset used in our paper and the Pre-Trained Model
 
 Please download from Google Drive | [Dataset](https://drive.google.com/file/d/1CRr0W5dr2uyzueSdJYOrXKbBoboS3cd-/view?usp=drive_link) | [Pre-Trained Model](https://drive.google.com/file/d/11GUFzzwlS8ZuKHKw8kG6SkOt-MvkdFSG/view?usp=drive_link) |
 
-And place the extracted `gaussian-dataset` and `gaussian-output` folders in the same directory as `gs_style.sh`
+And place the extracted `gaussian-dataset` and `gaussian-output` folders in the same directory as `train_style.sh`
 
 ### 2. Run train_style.sh
 
