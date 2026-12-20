@@ -146,12 +146,12 @@ python render.py \
   <div class="container is-max-desktop content">
     <h2 class="title">BibTeX</h2>
     <pre><code>@inproceedings{
-    yang2026augmented,
-    title={Augmented Radiance Field: A General Framework for Enhanced Gaussian Splatting},
-    author={Yixin Yang and Bojian Wu and Yang Zhou and Hui Huang},
-    booktitle={The Fourteenth International Conference on Learning Representations},
+    wen2026capacity,
+    title={Capacity-Controlled Multi-View Stylization of 3D Gaussian Splatting},
+    author={Zhihao Wen and Yixin Yang and Bojian Wu and Yang Zhou and Dani Lischinski and Daniel Cohen-Or and Hui Huang},
+    booktitle={European Conference on Computer Vision},
     year={2026},
-    url={https://xiaoxinyyx.github.io/AuGS/}
+    url={https://vcc2310.github.io/SceneStyler/}
 }</code></pre>
   </div>
 </section>
