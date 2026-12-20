@@ -1,7 +1,7 @@
 # Capacity-Controlled Multi-View Stylization of 3D Gaussian Splatting
-Yixin Yang, Bojian Wu, Yang Zhou, Hui Huang 
+Zhihao Wen, Yixin Yang, Bojian Wu, Yang Zhou, Dani Lischinski, Daniel Cohen-Or, Hui Huang
 <br>
-| [Project Page](https://xiaoxinyyx.github.io/AuGS/) | [Full Paper](https://xiaoxinyyx.github.io/AuGS/static/images/AuGS_ICLR2026.pdf) | 
+| [Project Page](https://vcc2310.github.io/SceneStyler/) | [Full Paper](https://arxiv.org/pdf/2606.26754) |
 <br>
 
 ## Installation
