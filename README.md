@@ -6,18 +6,18 @@ Zhihao Wen, Yixin Yang, Bojian Wu, Yang Zhou, Dani Lischinski, Daniel Cohen-Or, 
 
 ## Installation
 
-Create virtual environment.
+Create virtual environment
 ```shell
 conda create -n SceneStyler python=3.9
 conda activate SceneStyler
 ```
 
-Install pytorch.
+Install pytorch
 ```shell
 pip install torch==2.0.0 torchvision==0.15.1 torchaudio==2.0.1 --index-url https://download.pytorch.org/whl/cu118
 ```
 
-Install dependencies.
+Install dependencies
 ```shell
 pip install -r requirements.txt
 ```
@@ -64,7 +64,7 @@ And follow the steps in [Depth regularization](https://github.com/graphdeco-inri
 SRC_PATH="[path to dataset]" \
 MODEL_PATH="[path to save ply]" \
 DEPTH_PATH="[path to depth map]" \
-bash train_style.sh
+bash train_gs.sh
 ```
 
 ### 3. Run train_style.sh
