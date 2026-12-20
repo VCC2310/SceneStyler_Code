@@ -56,7 +56,7 @@ bash train_style.sh
 
 You can refer to [Processing your own Scenes](https://github.com/graphdeco-inria/gaussian-splatting#processing-your-own-scenes) on 3DGS Github to obtain your dataset
 
-And follow the steps in [Depth regularization](https://github.com/graphdeco-inria/gaussian-splatting#depth-regularization) to obtain the depth map of the image
+And follow the steps in [Depth regularization](https://github.com/graphdeco-inria/gaussian-splatting#depth-regularization) to obtain the depth map of your image
 
 ```shell
 python train_3dgs.py \
