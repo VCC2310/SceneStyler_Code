@@ -6,6 +6,11 @@ Zhihao Wen, Yixin Yang, Bojian Wu, Yang Zhou, Dani Lischinski, Daniel Cohen-Or, 
 
 ## Installation
 
+Clone the repository
+```shell
+git clone https://github.com/VCC2310/SceneStyler_Code.git --recursive
+```
+
 Create virtual environment
 ```shell
 conda create -n SceneStyler python=3.9
