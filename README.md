@@ -71,7 +71,7 @@ bash train_style.sh
 
 ```shell
 SRC_PATH="[path to dataset]" \
-PLY_PATH="[path to pre-trained ply]" \
+PLY_PATH="[path to ply]" \
 STYLE_PATH="[path to style image]" \
 STYLE_MODEL_PATH="[path to save style ply]" \
 bash train_style.sh
